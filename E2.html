@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!-- E2.html
+     Author:  your name
+     Purpose: a timetable with grid line placement -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercise 2: Timetable</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 16px; }
+    .timetable { grid-auto-rows: minmax(48px, auto); }
+    .timetable > * { border-radius: 8px; padding: 8px; font-size: 14px; }
+    .room { background: #0f172a; color: white; font-weight: 700; text-align: center; }
+    .time { color: #475569; font-weight: 700; }
+    .talk { background: #e0f2fe; }
+    .keynote { background: #fde68a; font-weight: 700; text-align: center; }
+    .workshop { background: #ddd6fe; }
+    .lunch { background: #dcfce7; text-align: center; font-weight: 700; }
+    /* the headings and times are placed for you */
+    .room, .time { grid-row: 1; }
+    .r1 { grid-column: 2; } .r2 { grid-column: 3; } .r3 { grid-column: 4; }
+    .time { grid-column: 1; }
+    .t10 { grid-row: 2; } .t11 { grid-row: 3; } .t12 { grid-row: 4; }
+  </style>
+</head>
+<body>
+  <!-- Conference timetable -->
+  <div class="timetable">
+    <div class="room r1">Room A</div><div class="room r2">Room B</div><div class="room r3">Room C</div>
+    <div class="time">Time</div><div class="time t10">10:00</div><div class="time t11">11:00</div><div class="time t12">12:00</div>
+    <div class="keynote">Keynote: the future of the web</div>
+    <div class="workshop">Workshop: CSS grid from scratch</div>
+    <div class="talk">Accessibility in practice</div>
+    <div class="talk">Git for teams</div>
+    <div class="talk">Design systems</div>
+    <div class="talk">Your first API</div>
+    <div class="lunch">Lunch</div>
+  </div>
+</body>
+</html>
