@@ -71,7 +71,7 @@ E4.html is a recipe card: a photo with the recipe title on top of it, and a row 
 
 Copy your Introduce yourself site (with your style sheets from earlier labs, if you did them) into the E5 folder of this repository, then lay it out with grid.
 
-- [ ] Lay out each page with grid-template-areas: header, nav, main and footer (and an aside if you have one). Keep the flexbox nav from Lab 6 inside the header.
+- [ ] Lay out each page with grid-template-areas: header, nav, main and footer (and an aside if you have one). Move your nav out of the header into its own nav area beside main; inside it, the links can stay a flex container from Lab 6.
 - [ ] Turn your hobbies, projects or photos into a gallery with repeat(auto-fit, minmax(…, 1fr)), so it adapts to any width without media queries.
 - [ ] If you have a contact form, line up its labels and inputs with grid-template-columns: auto 1fr.
 - [ ] Add a comment to each grid saying why you chose grid rather than flexbox there.
